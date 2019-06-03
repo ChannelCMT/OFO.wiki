@@ -21,13 +21,13 @@ frame_data = pd.DataFrame(dict_data, index=pd.date_range('20160101',periods=5))
 print (frame_data)
 ```
 
-    {'a': [1, 2, 3, 4, 5], 'b': ['L', 'K', 'J', 'M', 'Z'], 'c': array([-1.06904743,  0.82887059,  0.5132024 ,  0.4273755 ,  1.13344737])}
+    {'a': [1, 2, 3, 4, 5], 'b': ['L', 'K', 'J', 'M', 'Z'], 'c': array([ 0.47581939, -1.47322633, -0.59169248, -1.02384063, -0.09795421])}
                 a  b         c
-    2016-01-01  1  L -1.069047
-    2016-01-02  2  K  0.828871
-    2016-01-03  3  J  0.513202
-    2016-01-04  4  M  0.427376
-    2016-01-05  5  Z  1.133447
+    2016-01-01  1  L  0.475819
+    2016-01-02  2  K -1.473226
+    2016-01-03  3  J -0.591692
+    2016-01-04  4  M -1.023841
+    2016-01-05  5  Z -0.097954
     
 
 
@@ -121,7 +121,7 @@ numbers.iloc[2,1]
 ### 3、 访问序列元素
 **loc works on labels in the index.**
 
-**iloc works on the positions in the index (so it only takes integers). **
+**iloc works on the positions in the index (so it only takes integers).**
 
 
 ```python
@@ -130,149 +130,34 @@ df = pd.DataFrame(np.random.randn(5,2),index=range(0,10,2),columns=list('AB'))
 
 
 ```python
-df
+print(df)
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>A</th>
-      <th>B</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>0.370168</td>
-      <td>-1.276846</td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td>-0.391108</td>
-      <td>1.909470</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>-0.681539</td>
-      <td>2.207083</td>
-    </tr>
-    <tr>
-      <th>6</th>
-      <td>0.868097</td>
-      <td>-0.868733</td>
-    </tr>
-    <tr>
-      <th>8</th>
-      <td>-0.615020</td>
-      <td>0.623378</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
+              A         B
+    0 -0.825461  0.272779
+    2 -0.649611 -0.140999
+    4  0.507637  1.655755
+    6  0.568669  0.545818
+    8 -1.532769  0.505135
+    
 
 
 ```python
-df.iloc[[2]]
+print(df.iloc[[2]])
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>A</th>
-      <th>B</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>4</th>
-      <td>-0.681539</td>
-      <td>2.207083</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
+              A         B
+    4  0.507637  1.655755
+    
 
 
 ```python
-df.loc[[2]]
+print(df.loc[[2]])
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>A</th>
-      <th>B</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>2</th>
-      <td>-0.391108</td>
-      <td>1.90947</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
+              A         B
+    2 -0.649611 -0.140999
+    
 
 ## ix
 
@@ -314,97 +199,23 @@ data.iloc[1,1]
 
 
 ```python
-data.loc['b':'c','B':'C']
+print(data.loc['b':'c','B':'C'])
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>B</th>
-      <th>C</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>b</th>
-      <td>5</td>
-      <td>8</td>
-    </tr>
-    <tr>
-      <th>c</th>
-      <td>6</td>
-      <td>9</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
+       B  C
+    b  5  8
+    c  6  9
+    
 
 
 ```python
-data.iloc[1:3,1:3]
+print(data.iloc[1:3,1:3])
 ```
 
-
-
-
-<div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>B</th>
-      <th>C</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>b</th>
-      <td>5</td>
-      <td>8</td>
-    </tr>
-    <tr>
-      <th>c</th>
-      <td>6</td>
-      <td>9</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
+       B  C
+    b  5  8
+    c  6  9
+    
 
 
 ```python
@@ -428,6 +239,8 @@ print(data.ix['b':'c','B':'C'])
        B  C
     b  5  8
     c  6  9
+    
+
     
 
 ### 4、 布尔索引
