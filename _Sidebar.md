@@ -9,6 +9,7 @@
   * [python函数设计](https://github.com/ChannelCMT/OFO/wiki/python%E5%87%BD%E6%95%B0%E8%AE%BE%E8%AE%A1)
   * [python模块导入](https://github.com/ChannelCMT/OFO/wiki/python%E6%A8%A1%E5%9D%97%E5%AF%BC%E5%85%A5)
   * [python内建函数](https://github.com/ChannelCMT/OFO/wiki/python%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0)
+  * [python递归函数](https://github.com/ChannelCMT/OFO/wiki/python%E9%80%92%E5%BD%92%E5%87%BD%E6%95%B0)
 * 数据处理
 * 交易所数据获取
 * 分析工具
