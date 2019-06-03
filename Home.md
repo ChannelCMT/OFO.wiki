@@ -34,6 +34,7 @@ Welcome to the OFO wiki!
 * [因子分析（by+alphalens）](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E5%88%86%E6%9E%90%EF%BC%88by-alphalens%EF%BC%89)
 * [因子分析](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E5%88%86%E6%9E%90)
 * [自定义因子、事件分析](https://github.com/ChannelCMT/OFO/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9B%A0%E5%AD%90%E3%80%81%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90)
+* [因子预处理方法、多因子合成](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E9%A2%84%E5%A4%84%E7%90%86%E6%96%B9%E6%B3%95%E3%80%81%E5%A4%9A%E5%9B%A0%E5%AD%90%E5%90%88%E6%88%90)
 ## 研究素材
 ## 因子算法
 
