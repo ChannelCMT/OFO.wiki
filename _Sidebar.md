@@ -18,6 +18,7 @@
   * [Numpy](https://github.com/ChannelCMT/OFO/wiki/Numpy)
   * [Series](https://github.com/ChannelCMT/OFO/wiki/Series)
   * [DataFrame](https://github.com/ChannelCMT/OFO/wiki/DataFrame)
+  * [Panel](https://github.com/ChannelCMT/OFO/wiki/Panel)
 * 交易所数据获取
 * 分析工具
 * 研究素材
