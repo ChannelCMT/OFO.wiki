@@ -274,7 +274,7 @@ legend（）里的参数
 
 
 ```python
-plt.plot?
+plt.plot？
 ```
 
 ### 课堂作业题  （线型、颜色、线宽、样式）
@@ -285,10 +285,10 @@ plt.plot?
 fig, ax = plt.subplots(figsize=(12,6))
 x = np.linspace(0, 5, 10)
 # #   line 1 -- line 4 ，线形图，蓝色线，线宽分别为 0.25 ，0.50 ， 1.00 ，2.00
-ax.plot(x, x+1, color=?, linewidth=?)
-ax.plot(x, x+2, ? ,?)
-ax.plot(x, x+3, ? ,?)
-ax.plot(x, x+4, ? ,?)
+ax.plot(x, x+1, color=？, linewidth=？)
+ax.plot(x, x+2, ？ ,？)
+ax.plot(x, x+3, ？ ,？)
+ax.plot(x, x+4, ？ ,？)
 
 #   line 5 -- line 8 ，线形图，红色，线宽为2 ，线型（linestyle=）分别为 ‘-‘  ,‘-.’, ‘:’, ‘steps’
 ax.plot(x, x+5, )
