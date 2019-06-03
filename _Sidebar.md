@@ -12,6 +12,7 @@
   * [python递归函数](https://github.com/ChannelCMT/OFO/wiki/python%E9%80%92%E5%BD%92%E5%87%BD%E6%95%B0)
   * [python高级特性](https://github.com/ChannelCMT/OFO/wiki/python%E9%AB%98%E7%BA%A7%E7%89%B9%E6%80%A7)
   * [python异常处理](https://github.com/ChannelCMT/OFO/wiki/python%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86)
+  * [python面向对象](https://github.com/ChannelCMT/OFO/wiki/python%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1)
 * 数据处理
 * 交易所数据获取
 * 分析工具
