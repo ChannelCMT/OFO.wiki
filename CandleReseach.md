@@ -53,6 +53,8 @@ Close-Open<Abs(0.001)
 
 High-Low>0.001
 
+---
+
 **6. 缺口Gap**
 
 open[-1]-close[-2]>0.01
