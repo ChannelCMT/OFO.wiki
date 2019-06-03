@@ -32,6 +32,7 @@ Welcome to the OFO wiki!
 ## 交易所数据获取
 ## 分析工具
 * [因子分析（by+alphalens）](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E5%88%86%E6%9E%90%EF%BC%88by-alphalens%EF%BC%89)
+* [因子分析](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E5%88%86%E6%9E%90)
 ## 研究素材
 ## 因子算法
 
