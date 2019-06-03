@@ -17,7 +17,8 @@ Welcome to the OFO wiki!
 * [python面向对象](https://github.com/ChannelCMT/OFO/wiki/python%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1)
 * [python继承组合](https://github.com/ChannelCMT/OFO/wiki/python%E7%BB%A7%E6%89%BF%E7%BB%84%E5%90%88)
 ## 数据处理
-* [numpy](https://github.com/ChannelCMT/OFO/wiki/numpy)
+* [Numpy](https://github.com/ChannelCMT/OFO/wiki/numpy)
+* [Series](https://github.com/ChannelCMT/OFO/wiki/Series)
 ## 交易所数据获取
 ## 分析工具
 ## 研究素材
