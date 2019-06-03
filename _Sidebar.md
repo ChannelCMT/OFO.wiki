@@ -21,6 +21,7 @@
   * [Panel](https://github.com/ChannelCMT/OFO/wiki/Panel)
   * [Datetime](https://github.com/ChannelCMT/OFO/wiki/Datetime)
   * [数据格式转换与迭代](https://github.com/ChannelCMT/OFO/wiki/%E6%95%B0%E6%8D%AE%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%E4%B8%8E%E8%BF%AD%E4%BB%A3)
+  * [Matplotlib](https://github.com/ChannelCMT/OFO/wiki/Matplotlib)
 * 交易所数据获取
 * 分析工具
 * 研究素材
