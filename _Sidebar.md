@@ -8,6 +8,7 @@
   * [python流程控制](https://github.com/ChannelCMT/OFO/wiki/python%E6%B5%81%E7%A8%8B%E6%8E%A7%E5%88%B6)
   * [python函数设计](https://github.com/ChannelCMT/OFO/wiki/python%E5%87%BD%E6%95%B0%E8%AE%BE%E8%AE%A1)
   * [python模块导入](https://github.com/ChannelCMT/OFO/wiki/python%E6%A8%A1%E5%9D%97%E5%AF%BC%E5%85%A5)
+  * [python内建函数](https://github.com/ChannelCMT/OFO/wiki/python%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0)
 * 数据处理
 * 交易所数据获取
 * 分析工具
