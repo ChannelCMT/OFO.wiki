@@ -27,6 +27,7 @@ Welcome to the OFO wiki!
 * [Pandas计算](https://github.com/ChannelCMT/OFO/wiki/Pandas%E8%AE%A1%E7%AE%97)
 * [Talib](https://github.com/ChannelCMT/OFO/wiki/Talib)
 * [CandleReseach](https://github.com/ChannelCMT/OFO/wiki/CandleReseach)
+* [如何统计收益率](https://github.com/ChannelCMT/OFO/wiki/%E5%A6%82%E4%BD%95%E7%BB%9F%E8%AE%A1%E6%94%B6%E7%9B%8A%E7%8E%87)
 ## 交易所数据获取
 ## 分析工具
 ## 研究素材
