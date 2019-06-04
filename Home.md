@@ -43,6 +43,9 @@ Welcome to the OFO wiki!
 * [策略组合](https://github.com/ChannelCMT/OFO/wiki/%E7%AD%96%E7%95%A5%E7%BB%84%E5%90%88)
 * [附：交并集投资组合回测结果](https://github.com/ChannelCMT/OFO/wiki/%E9%99%84%EF%BC%9A%E4%BA%A4%E5%B9%B6%E9%9B%86%E6%8A%95%E8%B5%84%E7%BB%84%E5%90%88%E5%9B%9E%E6%B5%8B%E7%BB%93%E6%9E%9C)
 ## 研究素材
+
+* [蜡烛图-1根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-1%E6%A0%B9bar)
+
 ## 因子算法
 * [技术因子-类别一常用技术指标](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%B8%80%E5%B8%B8%E7%94%A8%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87)
 * [技术因子-类别二动量类](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%BA%8C%E5%8A%A8%E9%87%8F%E7%B1%BB)
