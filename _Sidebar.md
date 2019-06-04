@@ -43,6 +43,7 @@
 * 研究素材
   * [HFDataView](https://github.com/ChannelCMT/OFO/wiki/HFDataView)
   * [Alpha101Research](https://github.com/ChannelCMT/OFO/wiki/Alpha101Research)
+  * [MAStatisticResearch](https://github.com/ChannelCMT/OFO/wiki/MAStatisticResearch)
   * [蜡烛图-1根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-1%E6%A0%B9bar)
   * [蜡烛图-2根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-2%E6%A0%B9bar)
   * [蜡烛图-3根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-3%E6%A0%B9bar)
