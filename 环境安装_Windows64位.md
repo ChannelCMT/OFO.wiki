@@ -8,6 +8,7 @@
 
 如果已经成功安装了Anaconda3可以跳过此步骤。
 
+
 点击下面的链接下载windows64位版的Anaconda3
 https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-5.0.0-Windows-x86_64.exe
 
