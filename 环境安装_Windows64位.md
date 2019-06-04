@@ -1,1 +1,137 @@
-环境安装_Windows64位
+# Windows64位环境安装
+
+标签（空格分隔）： 环境安装
+
+---
+
+## 安装Anaconda3
+
+如果已经成功安装了Anaconda3可以跳过此步骤。
+
+点击下面的链接下载windows64位版的Anaconda3
+https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-5.0.0-Windows-x86_64.exe
+
+下载完成后直接双击应用程序安装。
+
+如果失效，可以到官网下载
+https://www.anaconda.com/distribution/#download-section
+
+**注意**：当安装运行到该步骤时两个选项都要勾选，否咋不会添加环境变量，将导致在命令行中无法使用conda
+
+![image.png-29.4kB][1]
+
+## 命令行与环境变量
+
+***命令行(命令提示符)*** 是在操作系统中，提示进行命令输入的一种工作提示符。在windows环境下，命令行程序为cmd.exe。
+
+***环境变量*** 一般是指在操作系统中用来指定操作系统运行环境的一些参数，如：临时文件夹位置和系统文件夹位置等。
+
+一般地，在命令行中运行命令时系统会在环境变量中寻找对应的文件并执行。
+
+以刚刚安装的**anaconda**为例：
+
+### 打开命令行
+
+第一种方式：同时按下**windows**+**R**键，然后在弹出的窗口中输入**cmd**，回车执行，即可打开一个命令行窗口。在命令行中输入命令按下回车即可执行。下面的代码均为在打开的命令行窗口中输入。
+
+第二种方式：也可以从开始菜单中输入cmd，如图所示。
+
+![image.png-225.9kB][2]
+  
+安装完后打开命令行并输入：
+> 
+conda -V
+
+如下图所示说明Anaconda安装完成。
+
+![image.png-1.4kB][3]
+
+如果以前有安装Anaconda但担心版本太老，可以用一下命令更新conda到最新版本：
+> 
+conda update conda 
+
+命令执行时会要求确认，此时输入y并回车确认。
+
+## 使用pip安装python第三方包
+
+可以用以下命令在python环境中安装第三方包(**packagename**代表**包名**或者**本地文件路径**)：
+> 
+pip install packagename 
+
+大部分包可以通过输入包名从网络直接下载并安装，但某些包在安装时需要 **c++ compiler** ，如果没有安装 **c++ compiler** ， 可以从下面的网站直接下载编译好的版本并安装：
+
+https://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+以下包需要从**上面的网站**下载并安装：
+> 
+ta-lib  
+python_snappy
+
+
+
+下载时选择**(cp36, win64)**的版本，如下图所示,如果出现报错，选择TA_Lib‑0.4.17‑cp37‑cp37m‑win_amd64.whl的文件进行下载安装
+![image.png-27.2kB][4]
+
+![image.png-35.5kB][5]
+
+下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格，分别安装）
+例：
+> 
+pip install D:/environments/win64/TA_Lib‑0.4.17‑cp36‑cp36m‑win_amd64.whl
+pip install D:/environments/win64/python_snappy‑0.5.3‑cp36‑cp36m‑win_amd64.whl
+
+用下面的命令可以查看是否安装了对应的包：
+> 
+pip show packagename
+
+![image.png-5.7kB][6]
+
+
+
+## 安装git
+
+安装了git后可以通过pip直接从github仓库中下载项目源码并安装到python环境中。
+点击下面链接下载安装程序：
+https://github.com/git-for-windows/git/releases/download/v2.16.2.windows.1/Git-2.16.2-64-bit.exe
+下载完成后直接双击打开安装即可。
+
+安装完成后可以在开始栏中找到**git bash**
+
+## 安装jaqs
+
+> 
+pip install jaqs==0.6.11
+pip install jaqs-fxdayu
+
+下载需要稍微等待一段时间，如果安装失败，则检查是否安装安装了 **python_snappy** (python第三方包)。
+
+### jaqs-fxdayu
+大鱼金融在jaqs官方版本的基础上,重点改进和优化了股票多因子研究部分的功能,帮助使用者更方便的去设计/评估和分析因子表现,优化因子效果，进行因子组合研。了解更多：https://github.com/xingetouzi/jaqs-fxdayu 。
+
+## 安装mpl_finance
+
+> 
+pip install mpl_finance
+
+## 安装TA-Lib
+
+到上面提供的网站中下载编译好的版本：
+https://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+
+
+# 下载链接
+|名称|链接|
+|:---:|:---:|
+|Anaconda3|https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-5.0.0-Windows-x86_64.exe|
+|py_install|https://pan.baidu.com/s/1XZaLhKnhvXppxoShHL2z8w|
+|git|https://github.com/git-for-windows/git/releases/download/v2.16.2.windows.1/Git-2.16.2-64-bit.exe|
+|Windows binaries for python extension packages|https://www.lfd.uci.edu/~gohlke/pythonlibs/|
+
+
+  [1]: http://static.zybuluo.com/Channelchan/qygsled5oumfwunku05r33j3/image.png
+  [2]: http://static.zybuluo.com/Channelchan/9y0igztw4nydeigox2d9vip7/image.png
+  [3]: http://static.zybuluo.com/Channelchan/5yy9b5umdpw6839lavlsr4g9/image.png
+  [4]: http://static.zybuluo.com/Channelchan/2c0i05qqpe1pbbnc8ztrgc80/image.png
+  [5]: http://static.zybuluo.com/Channelchan/4hp6dcaqtvco8bqt6mps2rbz/image.png
+  [6]: http://static.zybuluo.com/Channelchan/f9qfuhdm8p0bsndjldasg7dm/image.png
