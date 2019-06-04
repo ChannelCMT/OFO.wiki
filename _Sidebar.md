@@ -46,3 +46,4 @@
   * [技术因子-类别二动量类](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%BA%8C%E5%8A%A8%E9%87%8F%E7%B1%BB)
   * [技术因子-类别三情绪类](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%B8%89%E6%83%85%E7%BB%AA%E7%B1%BB)
   * [技术因子-类别四收益风险类](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E5%9B%9B%E6%94%B6%E7%9B%8A%E9%A3%8E%E9%99%A9%E7%B1%BB)
+  * [alpha191](https://github.com/ChannelCMT/OFO/wiki/Alpha191)
