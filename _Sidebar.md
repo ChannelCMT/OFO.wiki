@@ -43,3 +43,4 @@
 * 研究素材
 * 因子算法
   * [技术因子-类别一常用技术指标](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%B8%80%E5%B8%B8%E7%94%A8%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87)
+  * [技术因子-类别二动量类](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%BA%8C%E5%8A%A8%E9%87%8F%E7%B1%BB)
