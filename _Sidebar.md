@@ -22,7 +22,7 @@
   * [Panel](https://github.com/ChannelCMT/OFO/wiki/Panel)
   * [Datetime](https://github.com/ChannelCMT/OFO/wiki/Datetime)
   * [数据格式转换与迭代](https://github.com/ChannelCMT/OFO/wiki/%E6%95%B0%E6%8D%AE%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%E4%B8%8E%E8%BF%AD%E4%BB%A3)
-*数据计算与展示
+* 数据计算与展示
   * [Matplotlib](https://github.com/ChannelCMT/OFO/wiki/Matplotlib)
   * [Pandas计算](https://github.com/ChannelCMT/OFO/wiki/Pandas%E8%AE%A1%E7%AE%97)
   * [Talib](https://github.com/ChannelCMT/OFO/wiki/Talib)
@@ -34,6 +34,7 @@
   * [获取金融数据--Futures，A Share](https://github.com/ChannelCMT/OFO/wiki/%E8%8E%B7%E5%8F%96%E9%87%91%E8%9E%8D%E6%95%B0%E6%8D%AE--Futures%EF%BC%8CA-Share)
   * [获取金融数据--OKEX](https://github.com/ChannelCMT/OFO/wiki/%E8%8E%B7%E5%8F%96%E9%87%91%E8%9E%8D%E6%95%B0%E6%8D%AE--OKEX)
   * [获取金融数据--BINANCE](https://github.com/ChannelCMT/OFO/wiki/%E8%8E%B7%E5%8F%96%E9%87%91%E8%9E%8D%E6%95%B0%E6%8D%AE--BINANCE)
+
 * 因子横截面排序分析
   * [因子分析（by+alphalens）](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E5%88%86%E6%9E%90%EF%BC%88by-alphalens%EF%BC%89)
   * [因子分析](https://github.com/ChannelCMT/OFO/wiki/%E5%9B%A0%E5%AD%90%E5%88%86%E6%9E%90)
