@@ -10,6 +10,8 @@
 点击下面链接下载macos版**Anaconda3** :
 https://repo.anaconda.com/archive/Anaconda3-2019.03-MacOSX-x86_64.pkg
 
+如果网站失效，到官网上下载：https://www.anaconda.com/distribution/#download-section
+
 下载完成后可以双击打开：
 
 * 下面的步骤都选择继续，以默认方式安装。
