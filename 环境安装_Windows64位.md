@@ -20,7 +20,9 @@ https://www.anaconda.com/distribution/#download-section
 
 **注意**：当安装运行到该步骤时两个选项都要勾选，否咋不会添加环境变量，将导致在命令行中无法使用conda
 
-![image.png-29.4kB][1]
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/%E6%89%93%E5%8B%BE.png)
+
+
 
 ## 命令行与环境变量
 
@@ -36,19 +38,27 @@ https://www.anaconda.com/distribution/#download-section
 
 第一种方式：同时按下**windows**+**R**键，然后在弹出的窗口中输入**cmd**，回车执行，即可打开一个命令行窗口。在命令行中输入命令按下回车即可执行。下面的代码均为在打开的命令行窗口中输入。
 
-第二种方式：也可以从开始菜单中输入cmd，如图所示。
+windows键
 
-![image.png-225.9kB][2]
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/win.png)
+
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/cmd2.png)
+
+第二种方式：也可以从开始菜单中输入cmd，如图所示。
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/cmd.png)
+
 
 第三种方式：还是打开你课件所在位置的文件夹，在空白的地方，按Shift+鼠标右键，也能点击打开PowerShell（PowerShell可以看作是cmd的升级版、补充版）或命令行。
 同样cmd打开后，所在位置也在这个文件夹
-图片
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/PowerShell.png)
   
 安装完后打开命令行并输入：
-> 
-conda -V
+
+`conda -V`
 
 如下图所示说明Anaconda安装完成。
+
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/conda.png)
 
 ![image.png-1.4kB][3]
 
@@ -80,15 +90,19 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 进入后搜索“ TA_lib ”，你应该知道搜索的快捷键是“Ctrl+F”吧，这能帮你省不少力气
 
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/talib.png)
+
 如何确定合适的版本？python -V
 
 在命令行窗口界面输入：
 `python -V`
 
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/python-v.png)
+
 可以看到此时的Python的3.6版本，又因为是64位操作系统，所以下载cp36，win64的版本。
 如果你的版本是3.7的，下载cp37，win64的版本。
 
-下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格，分别安装）
+下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格）
 例：
 > 
 `pip install D:/environments/win64/TA_Lib‑0.4.17‑cp36‑cp36m‑win_amd64.whl`
@@ -100,17 +114,20 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 搜索“python_snappy”，下载对应版本。
 
-下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格，分别安装）
+下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格）
 例：
 > 
 
 `pip install D:/environments/win64/python_snappy‑0.5.3‑cp36‑cp36m‑win_amd64.whl`
 
-用下面的命令可以查看是否安装了对应的包：
-> 
-pip show packagename
 
-![image.png-5.7kB][6]
+用下面的命令可以查看是否安装了对应的包：
+
+`pip show packagename`
+`#pacakagename要替换成具体的工具包名称`
+
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/show.png)
+
 
 
 
@@ -132,7 +149,8 @@ pip install jaqs-fxdayu
 下载需要稍微等待一段时间，如果安装失败，则检查是否安装安装了 **python_snappy** (python第三方包)。
 
 如果出现retrying的报错：
-图片
+
+![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/retrying.png)
 
 解决方法：
 
@@ -154,7 +172,7 @@ pip install mpl_finance
 # 下载链接
 |名称|链接|
 |:---:|:---:|
-|Anaconda3|https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-5.0.0-Windows-x86_64.exe|
+|Anaconda3|https://www.anaconda.com/distribution/#download-section|
 |py_install|https://pan.baidu.com/s/1XZaLhKnhvXppxoShHL2z8w|
 |git|https://github.com/git-for-windows/git/releases/download/v2.16.2.windows.1/Git-2.16.2-64-bit.exe|
 |Windows binaries for python extension packages|https://www.lfd.uci.edu/~gohlke/pythonlibs/|
