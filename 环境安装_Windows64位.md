@@ -13,7 +13,6 @@
 https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-5.0.0-Windows-x86_64.exe
 
 
-https://raw.githubusercontent.com/ChannelCMT/ofo-webshow/master/win/win.png
 下载完成后直接双击应用程序安装。
 
 如果失效，可以到官网下载
