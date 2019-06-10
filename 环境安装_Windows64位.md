@@ -59,27 +59,47 @@ conda update conda
 > 
 pip install packagename 
 
-大部分包可以通过输入包名从网络直接下载并安装，但某些包在安装时需要 **c++ compiler** ，如果没有安装 **c++ compiler** ， 可以从下面的网站直接下载编译好的版本并安装：
 
-https://www.lfd.uci.edu/~gohlke/pythonlibs/
-
-以下包需要从**上面的网站**下载并安装：
+以下包需要从**下面的网站**下载并安装：
 > 
 ta-lib  
 python_snappy
 
 
+大部分包可以通过输入包名从网络直接下载并安装，但某些包在安装时需要 **c++ compiler** ，如果没有安装 **c++ compiler** ， 可以从下面的网站直接下载编译好的版本并安装：
 
-下载时选择**(cp36, win64)**的版本，如下图所示,如果出现报错，选择TA_Lib‑0.4.17‑cp37‑cp37m‑win_amd64.whl的文件进行下载安装
-![image.png-27.2kB][4]
+https://www.lfd.uci.edu/~gohlke/pythonlibs/
 
-![image.png-35.5kB][5]
+
+### 安装 ta-lib 
+
+进入后搜索“ TA_lib ”，你应该知道搜索的快捷键是“Ctrl+F”吧，这能帮你省不少力气
+
+如何确定合适的版本？python -V
+
+在命令行窗口界面输入：
+`python -V`
+
+可以看到此时的Python的3.6版本，又因为是64位操作系统，所以下载cp36，win64的版本。
+如果你的版本是3.7的，下载cp37，win64的版本。
 
 下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格，分别安装）
 例：
 > 
-pip install D:/environments/win64/TA_Lib‑0.4.17‑cp36‑cp36m‑win_amd64.whl
-pip install D:/environments/win64/python_snappy‑0.5.3‑cp36‑cp36m‑win_amd64.whl
+`pip install D:/environments/win64/TA_Lib‑0.4.17‑cp36‑cp36m‑win_amd64.whl`
+
+
+### 安装 python_snappy
+
+安装网址仍然是：https://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+搜索“python_snappy”，下载对应版本。
+
+下载完成后按照使用 **pip install** 命令安装 （将文件拖到install后面，注意空格，分别安装）
+例：
+> 
+
+`pip install D:/environments/win64/python_snappy‑0.5.3‑cp36‑cp36m‑win_amd64.whl`
 
 用下面的命令可以查看是否安装了对应的包：
 > 
@@ -106,6 +126,14 @@ pip install jaqs-fxdayu
 
 下载需要稍微等待一段时间，如果安装失败，则检查是否安装安装了 **python_snappy** (python第三方包)。
 
+如果出现retrying的报错：
+图片
+
+解决方法：
+
+`pip install jaqs==0.6.11 -i https://pypi.douban.com/simple`
+`pip install jaqs_fxdayu -i https://pypi.douban.com/simple`
+
 ### jaqs-fxdayu
 大鱼金融在jaqs官方版本的基础上,重点改进和优化了股票多因子研究部分的功能,帮助使用者更方便的去设计/评估和分析因子表现,优化因子效果，进行因子组合研。了解更多：https://github.com/xingetouzi/jaqs-fxdayu 。
 
@@ -114,10 +142,7 @@ pip install jaqs-fxdayu
 > 
 pip install mpl_finance
 
-## 安装TA-Lib
 
-到上面提供的网站中下载编译好的版本：
-https://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 
 
