@@ -10,6 +10,7 @@
 
 
 点击下面的链接下载windows64位版的Anaconda3
+
 https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/Anaconda3-5.0.0-Windows-x86_64.exe
 
 下载完成后直接双击应用程序安装。
@@ -38,6 +39,10 @@ https://www.anaconda.com/distribution/#download-section
 第二种方式：也可以从开始菜单中输入cmd，如图所示。
 
 ![image.png-225.9kB][2]
+
+第三种方式：还是打开你课件所在位置的文件夹，在空白的地方，按Shift+鼠标右键，也能点击打开PowerShell（PowerShell可以看作是cmd的升级版、补充版）或命令行。
+同样cmd打开后，所在位置也在这个文件夹
+图片
   
 安装完后打开命令行并输入：
 > 
@@ -155,9 +160,4 @@ pip install mpl_finance
 |Windows binaries for python extension packages|https://www.lfd.uci.edu/~gohlke/pythonlibs/|
 
 
-  [1]: http://static.zybuluo.com/Channelchan/qygsled5oumfwunku05r33j3/image.png
-  [2]: http://static.zybuluo.com/Channelchan/9y0igztw4nydeigox2d9vip7/image.png
-  [3]: http://static.zybuluo.com/Channelchan/5yy9b5umdpw6839lavlsr4g9/image.png
-  [4]: http://static.zybuluo.com/Channelchan/2c0i05qqpe1pbbnc8ztrgc80/image.png
-  [5]: http://static.zybuluo.com/Channelchan/4hp6dcaqtvco8bqt6mps2rbz/image.png
-  [6]: http://static.zybuluo.com/Channelchan/f9qfuhdm8p0bsndjldasg7dm/image.png
+ 
