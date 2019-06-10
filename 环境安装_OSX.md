@@ -3,6 +3,7 @@
 
 ---
 
+
 ## 安装Anaconda3
 
 如果已经成功安装了Anaconda3可以跳过此步骤。
@@ -48,7 +49,8 @@ homebrew是macos的包管理软件，可以用来从网络直接下载并安装m
 ```
 安装过程中会提示输入密码(一般为登录密码)，输入后回车继续。
 
-
+注：如果安装homebrew的过程中出现问题，可以参考以下链接中的mac部分进行下载homebrew:
+https://shimo.im/docs/TjGed3PsJNoT6Wn1
 
 ## 使用pip安装python第三方包
 
