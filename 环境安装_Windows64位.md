@@ -1,6 +1,5 @@
 # Windows64位环境安装
-
-标签（空格分隔）： 环境安装
+ 环境安装
 
 ---
 
@@ -60,11 +59,10 @@ windows键
 
 ![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/conda.png)
 
-![image.png-1.4kB][3]
 
 如果以前有安装Anaconda但担心版本太老，可以用一下命令更新conda到最新版本：
-> 
-conda update conda 
+
+`conda update conda `
 
 命令执行时会要求确认，此时输入y并回车确认。
 
@@ -92,7 +90,7 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 ![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/talib.png)
 
-如何确定合适的版本？python -V
+图片里面有很多版本，我们该如何确定合适的版本？
 
 在命令行窗口界面输入：
 `python -V`
@@ -124,7 +122,8 @@ https://www.lfd.uci.edu/~gohlke/pythonlibs/
 用下面的命令可以查看是否安装了对应的包：
 
 `pip show packagename`
-`#pacakagename要替换成具体的工具包名称`
+
+注释：pacakagename要替换成具体的工具包名称
 
 ![](https://github.com/ChannelCMT/ofo-webshow/blob/master/win/show.png)
 
@@ -142,9 +141,10 @@ https://github.com/git-for-windows/git/releases/download/v2.16.2.windows.1/Git-2
 
 ## 安装jaqs
 
-> 
-pip install jaqs==0.6.11
-pip install jaqs-fxdayu
+
+`pip install jaqs==0.6.11`
+
+`pip install jaqs-fxdayu`
 
 下载需要稍微等待一段时间，如果安装失败，则检查是否安装安装了 **python_snappy** (python第三方包)。
 
@@ -155,6 +155,7 @@ pip install jaqs-fxdayu
 解决方法：
 
 `pip install jaqs==0.6.11 -i https://pypi.douban.com/simple`
+
 `pip install jaqs_fxdayu -i https://pypi.douban.com/simple`
 
 ### jaqs-fxdayu
@@ -162,8 +163,8 @@ pip install jaqs-fxdayu
 
 ## 安装mpl_finance
 
-> 
-pip install mpl_finance
+
+`pip install mpl_finance`
 
 
 
