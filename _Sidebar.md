@@ -57,6 +57,7 @@
   * [1_Python技术分析](https://github.com/ChannelCMT/OFO/wiki/Python%E6%8A%80%E6%9C%AF%E5%88%86%E6%9E%90)
   * [2_移动平均线](https://github.com/ChannelCMT/OFO/wiki/2_%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%9D%87%E7%BA%BF)
   * [3_通道策略](https://github.com/ChannelCMT/OFO/wiki/3_%E9%80%9A%E9%81%93%E7%AD%96%E7%95%A5)
+  * [4_动能指标策略](https://github.com/ChannelCMT/OFO/wiki/4_%E5%8A%A8%E8%83%BD%E6%8C%87%E6%A0%87%E7%AD%96%E7%95%A5)
 
 
 * 附录：因子算法
