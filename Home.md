@@ -65,6 +65,8 @@ Welcome to the 从Python基础到分析（Level one） wiki!
 * [3_通道策略](https://github.com/ChannelCMT/OFO/wiki/3_%E9%80%9A%E9%81%93%E7%AD%96%E7%95%A5)
 * [4_动能指标策略](https://github.com/ChannelCMT/OFO/wiki/4_%E5%8A%A8%E8%83%BD%E6%8C%87%E6%A0%87%E7%AD%96%E7%95%A5)
 * [5_成交量指标策略](https://github.com/ChannelCMT/OFO/wiki/5_%E6%88%90%E4%BA%A4%E9%87%8F%E6%8C%87%E6%A0%87%E7%AD%96%E7%95%A5)
+* [6_线性回归策略](https://github.com/ChannelCMT/OFO/wiki/6_%E7%BA%BF%E6%80%A7%E5%9B%9E%E5%BD%92%E7%AD%96%E7%95%A5)
+
 
 ## 附录：因子算法
 * [技术因子-类别一常用技术指标](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E4%B8%80%E5%B8%B8%E7%94%A8%E6%8A%80%E6%9C%AF%E6%8C%87%E6%A0%87)
