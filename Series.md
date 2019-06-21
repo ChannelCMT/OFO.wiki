@@ -161,6 +161,11 @@ print(s.loc[(s < 3) & (s > 1)])
 
 ### 5、 使用Series处理时间序列
 
+
+sz50.xlsx数据链接：https://pan.baidu.com/s/1LO26_BDnFUFtVXB3lRZZPA 
+
+提取码：t2zu
+
 **读取excel数据并进行抽样resample()**
 
 
