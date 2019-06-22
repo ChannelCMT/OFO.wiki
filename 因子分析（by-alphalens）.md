@@ -17,6 +17,11 @@ Alphalens是一个Python第三方库，专门用于选股因子alpha(α)的绩�
 
 官方网站： http://quantopian.github.io/alphalens/index.html
 
+历史数据
+Factor链接：https://pan.baidu.com/s/1QHFTn4ya1Z2ph8VFeokP7Q 
+提取码：zlxr 
+
+
 ## 使用Alphalens的数据准备工作？
 
 * factor: MultiIndex（用stack()方法来转换）
@@ -37,38 +42,12 @@ Alphalens是一个Python第三方库，专门用于选股因子alpha(α)的绩�
     import warnings
     warnings.filterwarnings("ignore")
     dataview_folder = '../Factor'
-    if not (os.path.isdir(dataview_folder)):
-        os.makedirs(dataview_folder)
-    # 数据下载
-    def save_dataview():
-        data_config = {
-        "remote.data.address": "tcp://data.quantOS.org:8910",
-        "remote.data.username": "18566262672",
-        "remote.data.password": "eyJhbGciOiJIUzI1NiJ9.eyJjcmVhdGVfdGltZSI6IjE1MTI3MDI3NTAyMTIiLCJpc3MiOiJhdXRoMCIsImlkIjoiMTg1NjYyNjI2NzIifQ.O_-yR0zYagrLRvPbggnru1Rapk4kiyAzcwYt2a3vlpM"
-        }
-        ds = RemoteDataService()
-        ds.init_from_config(data_config)
-        dv = DataView()
-        props = {'start_date': 20140101, 'end_date': 20140201, 'universe': '000300.SH',
-                 'fields': "pb,pe,ps,float_mv,sw1",
-                 'freq': 1}
-        dv.init_from_config(props, ds)
-        dv.prepare_data()
-        dv.save_dataview(dataview_folder) # 保存数据文件到指定路径，方便下次直接加载
-    # save_dataview()
-```
-
-    
-
-
-```python
-# 加载数据
-
-dv = DataView()
-dv.load_dataview(dataview_folder)
+    dv = DataView()
+    dv.load_dataview(dataview_folder)    
 ```
 
     Dataview loaded successfully.
+    
     
 
 
