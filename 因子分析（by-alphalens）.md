@@ -21,6 +21,16 @@ Alphalens是一个Python第三方库，专门用于选股因子alpha(α)的绩�
 Factor链接：https://pan.baidu.com/s/1QHFTn4ya1Z2ph8VFeokP7Q 
 提取码：zlxr 
 
+如果出现cannot set WRITEABLE flag to True of this array的报错，降级numpy的版本。
+
+**windows:**
+在https://www.lfd.uci.edu/~gohlke/pythonlibs/
+
+中找到numpy的1.15.4的版本进行下载安装
+
+**mac:**
+pip install numpy==1.15.4
+
 
 ## 使用Alphalens的数据准备工作？
 
