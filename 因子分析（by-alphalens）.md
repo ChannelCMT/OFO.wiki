@@ -42,6 +42,8 @@ Factor链接：https://pan.baidu.com/s/1QHFTn4ya1Z2ph8VFeokP7Q
     import warnings
     warnings.filterwarnings("ignore")
     dataview_folder = '../Factor'
+    if not (os.path.isdir(dataview_folder)):
+        os.makedirs(dataview_folder)
     dv = DataView()
     dv.load_dataview(dataview_folder)    
 ```
