@@ -71,7 +71,10 @@ plt.show()
 
 ## 什么是ARIMA模型？
 ARMA模型其实就是将AR和MA模型结合起来。看一个ARMA(1,1)模型好了。
+
 ![](https://raw.githubusercontent.com/ChannelCMT/ofo-webshow/master/%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97/2_ARIMA%E6%A8%A1%E5%9E%8B%E4%B8%8EGARCH%E6%A8%A1%E5%9E%8B/ARMA.png)
+
+
 ![](https://raw.githubusercontent.com/ChannelCMT/ofo-webshow/master/%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97/2_ARIMA%E6%A8%A1%E5%9E%8B%E4%B8%8EGARCH%E6%A8%A1%E5%9E%8B/MODEL.png)
 
 
