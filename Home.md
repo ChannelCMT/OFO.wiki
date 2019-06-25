@@ -1,12 +1,9 @@
 Welcome to the 从Python基础到分析（Level one） wiki!
 
-sz50.xlsx数据下载地址：
-链接：https://pan.baidu.com/s/1LO26_BDnFUFtVXB3lRZZPA 
-提取码：t2zu 
+课程数据链接：https://pan.baidu.com/s/1DhrdbMDcjZB7NMqgGGklsg 
 
-JAQS-Factor数据下载地址：
-链接：https://pan.baidu.com/s/1QHFTn4ya1Z2ph8VFeokP7Q 
-提取码：zlxr 
+提取码：8hbn 
+
 
 ## python基础
 * [环境安装_Windows64位](https://github.com/ChannelCMT/OFO/wiki/%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85_Windows64%E4%BD%8D)
