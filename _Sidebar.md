@@ -62,3 +62,8 @@
   * [技术因子-类别四收益风险类](https://github.com/ChannelCMT/OFO/wiki/%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%90-%E7%B1%BB%E5%88%AB%E5%9B%9B%E6%94%B6%E7%9B%8A%E9%A3%8E%E9%99%A9%E7%B1%BB)
   * [Alpha191](https://github.com/ChannelCMT/OFO/wiki/Alpha191)
   * [Alpha101](https://github.com/ChannelCMT/OFO/wiki/Alpha101)
+  * [蜡烛图形态](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE%E5%BD%A2%E6%80%81)
+  * [蜡烛图-1根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-1%E6%A0%B9bar)
+  * [蜡烛图-2根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-2%E6%A0%B9bar)
+  * [蜡烛图-3根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-3%E6%A0%B9bar)
+  * [蜡烛图-4、5根bar](https://github.com/ChannelCMT/OFO/wiki/%E8%9C%A1%E7%83%9B%E5%9B%BE-4%E3%80%815%E6%A0%B9bar)
