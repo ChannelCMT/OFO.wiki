@@ -40,6 +40,7 @@
   * [附：交并集投资组合回测结果](https://github.com/ChannelCMT/OFO/wiki/%E9%99%84%EF%BC%9A%E4%BA%A4%E5%B9%B6%E9%9B%86%E6%8A%95%E8%B5%84%E7%BB%84%E5%90%88%E5%9B%9E%E6%B5%8B%E7%BB%93%E6%9E%9C)
 * 信号时间序列分析
   * [HFDataViewSignalResearch](https://github.com/ChannelCMT/OFO/wiki/HFDataViewSignalResearch)
+  * [时序基础概念演示](https://github.com/ChannelCMT/OFO/wiki/1_%E6%97%B6%E5%BA%8F%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%E6%BC%94%E7%A4%BA)
   * [HFDataView](https://github.com/ChannelCMT/OFO/wiki/HFDataView)
   * [Alpha101Research](https://github.com/ChannelCMT/OFO/wiki/Alpha101Research)
   * [MAStatisticResearch](https://github.com/ChannelCMT/OFO/wiki/MAStatisticResearch)
