@@ -42,9 +42,7 @@
   * [HFDataViewSignalResearch](https://github.com/ChannelCMT/OFO/wiki/HFDataViewSignalResearch)
   * [时序基础概念演示](https://github.com/ChannelCMT/OFO/wiki/1_%E6%97%B6%E5%BA%8F%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5%E6%BC%94%E7%A4%BA)
   * [ARIMA模型与GARCH模型](https://github.com/ChannelCMT/OFO/wiki/2_ARIMA%E6%A8%A1%E5%9E%8B%E4%B8%8EGARCH%E6%A8%A1%E5%9E%8B)
-  * [HFDataView](https://github.com/ChannelCMT/OFO/wiki/HFDataView)
-  * [Alpha101Research](https://github.com/ChannelCMT/OFO/wiki/Alpha101Research)
-  * [MAStatisticResearch](https://github.com/ChannelCMT/OFO/wiki/MAStatisticResearch)
+
 
 
 * CTA策略类型
