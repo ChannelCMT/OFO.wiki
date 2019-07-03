@@ -392,10 +392,11 @@ for element in arr3.flat:
     26
     
 
-## #课堂练习题
+## 课堂练习题
 **创建一个10*10的数组，并且边框是1，里面是0**
 
-![image.png](attachment:image.png)
+![](https://raw.githubusercontent.com/ChannelCMT/ofo-webshow/master/3_%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86/numpy%E9%83%A8%E5%88%86.png)
+
 
 ### 5、 更改数组的形状
 
@@ -531,9 +532,7 @@ print(np.dot(A, B))
 ### 逆矩阵
 矩阵与逆矩阵相乘为 [[1,0][0,1]]
 
-## $$A^{-1}*A=In$$
-## $$A*A^{−1}=In$$
-## $$In=[[1.,0.][0.,1.]]$$
+![](https://raw.githubusercontent.com/ChannelCMT/ofo-webshow/master/3_%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86/%E9%80%86%E7%9F%A9%E9%98%B5.png)
 
 
 ```python
